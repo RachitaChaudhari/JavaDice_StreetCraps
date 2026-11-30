@@ -24,16 +24,10 @@ public class JavaCraps{
                 System.out.println("Craps! You Lose.");
             }
             else{
-                // If it's not a win or loss, it becomes the Point
-                int newPoint = comeOutRoll;
+                int newPoint = comeOutRoll; // newPoint can be [1, 4, 5, 6, 8, 9, 10]
                 System.out.println("The Point is Now: " + newPoint);
-                
                 int currentRoll = 0;
                 
-                // TODO 4: De Morgan's Law
-                // Write a while loop condition that continues rolling as long as:
-                // currentRoll is NOT the point AND currentRoll is NOT 7.
-                // HINT: Use De Morgan's Law format: !(a || b) instead of (!a && !b)
                 boolean dcondition = true;
                 while (dcondition){
                     System.out.println("Press Enter to Roll for the Point...");
@@ -44,12 +38,18 @@ public class JavaCraps{
                     currentRoll = dieOne + dieTwo;
                     
                     System.out.println("You Rolled a " + currentRoll);
-                    if(currentRoll == newPoint){
-                        System.out.println("You Hit the Point! You Win!");
-                        dcondition = false;
+                    if (!((currentRoll == newPoint) || (currentRoll == 7))){
+                        continue;
                     }
-                    else if {
-                        System.out.println("7 Out! You Lose.");
+                    else{
+                        if (currentRoll == 7){
+                            System.out.println("7 Out! You Lose.");
+                            dcondition = false;
+                        }
+                        if (currentRoll == newPoint){
+                            System.out.println("You Hit the Point! You Win!");
+                        dcondition = false;
+                        }
                     }
                 }
             }

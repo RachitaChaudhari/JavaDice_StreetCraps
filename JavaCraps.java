@@ -38,7 +38,7 @@ public class JavaCraps{
                     currentRoll = dieOne + dieTwo;
                     
                     System.out.println("You Rolled a " + currentRoll);
-                    if (!((currentRoll == newPoint) || (currentRoll == 7))){
+                    if (!((currentRoll == newPoint) || (currentRoll == 7))){ // De Morgan's Law
                         continue;
                     }
                     else{
@@ -54,20 +54,16 @@ public class JavaCraps{
                 }
             }
             
-            /*
-            System.out.print("\nDo you want to play again? (yes/no): ");
-            String response = input.nextLine();
-            
-            // TODO 5: String .equals() method
-            // We cannot use == to compare Strings in Java because they are Objects.
-            // Update the condition below to check if 'response' equals "yes".
-            if (missingSomthinghere) {
+            System.out.print("\nDo you Want to Play Again? (Yes/No): ");
+            String userResponse = input.nextLine();
+
+            if (userResponse.equals("Yes")){
                 keepPlaying = true;
-            } else {
-                keepPlaying = false;
-                System.out.println("Thanks for playing!");
             }
-            */
+            else{
+                keepPlaying = false;
+                System.out.println("Thanks for Playing!");
+            }
         }
         input.close();
     }

@@ -1,6 +1,7 @@
 # JavaDice_StreetCraps
 
 #Street Craps Rules:
+
 <img width="807" height="224" alt="image" src="https://github.com/user-attachments/assets/f62ccd08-8ce0-425c-aa2e-12c2546d2675" />
 
 #Documentation: [https://docs.google.com/document/d/13XEYT8qo7IFgoa5FJq1foFczAt040_LlhGQUNYYXZPU/edit?usp=sharing](url)

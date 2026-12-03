@@ -4,13 +4,13 @@
   1. The Roller: Everyone rolls two dice. The highest roll becomes the "Roller". Ties re-roll until a winner is decided.
   2. The Bets: The Roller sets the bet amount. All other players must collectively match that bet.
   3. The Come Out Roll:
-    a. Roller bets on "Pass" (aiming for 7 or 11).
-    b. Others bet on "Crap" (aiming for 2, 3, or 12).
-  4. The Point: If the first roll is NOT a 7, 11, 2, 3, or 12, the rolled number becomes "The Point".
-  5. Rolling for the Point:
-    a. Pass bets now win if the Roller hits the Point before rolling a 7.
-    b. Crap bets (7 Out) now win if the Roller hits a 7 before the Point.
-    c. The Payout: Winner takes the pot (doubling their money). If the crowd wins, they split the Roller's money.
+       Roller bets on "Pass" (aiming for 7 or 11).
+       Others bet on "Crap" (aiming for 2, 3, or 12).
+  5. The Point: If the first roll is NOT a 7, 11, 2, 3, or 12, the rolled number becomes "The Point".
+  6. Rolling for the Point:
+       Pass bets now win if the Roller hits the Point before rolling a 7.
+       Crap bets (7 Out) now win if the Roller hits a 7 before the Point.
+       The Payout: Winner takes the pot (doubling their money). If the crowd wins, they split the Roller's money.
 
 #Documentation: [https://docs.google.com/document/d/13XEYT8qo7IFgoa5FJq1foFczAt040_LlhGQUNYYXZPU/edit?usp=sharing]([url](https://docs.google.com/document/d/13XEYT8qo7IFgoa5FJq1foFczAt040_LlhGQUNYYXZPU/edit?usp=sharing))
 <img width="634" height="457" alt="image" src="https://github.com/user-attachments/assets/5d9fadde-4b5b-4165-9fbb-7f1d66609799" />

@@ -20,7 +20,7 @@ The Payout: Winner takes the pot (doubling their money). If the crowd wins, they
 -----------------------------------------------------------------------------------------------------------------------------------------------
 <img width="634" height="457" alt="image" src="https://github.com/user-attachments/assets/5d9fadde-4b5b-4165-9fbb-7f1d66609799" />
 
-Link: [url](https://docs.google.com/document/d/13XEYT8qo7IFgoa5FJq1foFczAt040_LlhGQUNYYXZPU/edit?usp=sharing)
+Link: [1.3.8 Java Dice Masterdocs](https://docs.google.com/document/d/13XEYT8qo7IFgoa5FJq1foFczAt040_LlhGQUNYYXZPU/edit?usp=sharing)
 
 #The Blueprint:
 -----------------------------------------------------------------------------------------------------------------------------------------------
